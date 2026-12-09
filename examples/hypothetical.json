@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "title": "Hypothetical process-water reuse comparison",
+  "input_basis": "hypothetical",
+  "currency": "USD",
+  "price_basis": "Constant 2026 USD; all prices are invented demonstration inputs.",
+  "provenance": "All values in this example are invented for reproducible arithmetic, not observations, engineering benchmarks, local utility tariffs or project quotations. EPA, DOE and NIST references explain concepts only and supply none of these values.",
+  "annual_process_demand_m3": "100000",
+  "consumptive_fraction": "0.1",
+  "water_supply_cost_per_m3": "1.2",
+  "wastewater_cost_per_m3": "1.0",
+  "electricity_cost_per_kwh": "0.18",
+  "real_discount_rate": "0.05",
+  "analysis_years": 10,
+  "options": [
+    {
+      "id": "moderate",
+      "label": "Hypothetical moderate treatment",
+      "notes": "Invented scenario. Treats half of process return; recovered water is assumed suitable for the same process. No engineering feasibility or performance validation.",
+      "treated_fraction": "0.5",
+      "recovery_fraction": "0.75",
+      "treatment_kwh_per_m3_feed": "0.8",
+      "other_treatment_cost_per_m3_feed": "0.35",
+      "fixed_annual_cost": "15000",
+      "capital_cost": "250000"
+    },
+    {
+      "id": "higher_reuse",
+      "label": "Hypothetical higher reuse",
+      "notes": "Invented scenario with more treatment and capital. Greater reuse is not a recommendation or a claim of lower whole-site energy use.",
+      "treated_fraction": "0.9",
+      "recovery_fraction": "0.85",
+      "treatment_kwh_per_m3_feed": "1.6",
+      "other_treatment_cost_per_m3_feed": "0.45",
+      "fixed_annual_cost": "25000",
+      "capital_cost": "550000"
+    }
+  ]
+}
