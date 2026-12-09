@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "water-reuse-lab"
+version = "0.1.0"
+description = "Exact process-water, treatment electricity and incremental cost scenarios."
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Vikram Menon"}]
+readme = "README.md"
+dependencies = []
+
+[project.scripts]
+water-reuse-lab = "water_reuse_lab.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["water_reuse_lab*"]

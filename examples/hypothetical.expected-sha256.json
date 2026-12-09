@@ -1,0 +1,10 @@
+{
+  "purpose": "Deterministic regression hashes for this invented demonstration, not observed data or source authentication.",
+  "tool_version": "0.1.0",
+  "files": {
+    "input.json": "ff1acc139bc10690ad31c7db98651975ad440360ab2368824a65708fa601c522",
+    "report.json": "ad6100928a5973057ba1822b6c937f257cd8166cd6ac0d3017101f6b6b022691",
+    "summary.csv": "91f50ab7231a4a436ef634fae9cbe276e27eb63bb8371410408924463c077030",
+    "cashflows.csv": "be790d0879413ceff89799973caf4814b06341dc085bd3a1ee465eb16a9e4fb5"
+  }
+}
